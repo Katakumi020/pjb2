@@ -1,0 +1,12 @@
+{
+    "rodrigofaro123@gmail.com": {
+        "name": "rodrigo",
+        "password": "123321",
+        "created": "2025-07-31 21:30:15"
+    },
+    "aaa123@gmail.com": {
+        "name": "aaaa",
+        "password": "123321",
+        "created": "2025-07-31 21:41:14"
+    }
+}
